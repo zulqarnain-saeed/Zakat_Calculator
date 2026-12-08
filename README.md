@@ -1,44 +1,36 @@
-# 🕌 Zakat Calculator
+# Zakat Calculator
 
-## 💡 Overview
+A console-based C++ learning project that calculates net wealth, compares it with a gold-based Nisab threshold and displays a 2.5% Zakat calculation when the threshold is met.
 
-This is a **console-based Zakat Calculator** built using C++. It helps you calculate your net assets and determine whether Zakat (Islamic charitable obligation) is due, and if so, how much you need to pay.
+## How it works
 
----
+1. Enter assets such as cash, investments, gold, silver and business stock.
+2. Enter liabilities such as outstanding debts, unpaid wages and immediate bills.
+3. Enter a **gold price per gram manually**.
+4. The program calculates net assets = total assets minus total liabilities.
+5. The program compares net assets with the value of **87.48 grams of gold** based on the price entered.
+6. If the threshold is met, it calculates 2.5% of net assets and displays the remaining balance.
 
-## ⚙️ Features
+## Technology
 
-- Takes detailed input for different types of **assets and liabilities**
-- Uses **dynamic gold price** to calculate Nisab threshold
-- Calculates Zakat amount at **2.5%** of net assets (if applicable)
-- Displays net worth before and after paying Zakat
-- User-friendly text-based interface
+C++ console input/output, functions, arithmetic and conditional logic. There are no external APIs or live market-price integrations.
 
----
-
-## 📋 How It Works
-
-1. **Enter asset details**, such as cash, loans, investments, gold, silver, and business stock.
-2. **Enter liabilities**, including debts, wages, and immediate bills.
-3. **Provide the current gold price per gram**.
-4. The calculator checks if your net wealth meets the **Nisab threshold** (value of 87.48 grams of gold).
-5. If Zakat is due, it computes and shows the amount.
-
----
-
-## 💻 Technologies Used
-
-- C++
-- Console I/O (cin, cout)
-- Basic arithmetic and conditional logic
-- Functions for modular structure
-
----
-
-## 🚀 How to Run
-
-1. Clone the repository or download the files.
-2. Compile the code using a C++ compiler:
+## Build and run
 
 ```bash
-g++ zakat_calculator.cpp -o zakat_calculator
+g++ -std=c++11 "Zakat calculator.cpp" -o zakat-calculator
+./zakat-calculator
+```
+
+On Windows, run `zakat-calculator.exe`.
+
+## Limitations
+
+- The application does **not** fetch current gold prices. The user must supply the price.
+- Threshold examples printed by the program are illustrative; calculations use the entered gold price.
+- This is a simplified educational calculation, not a comprehensive religious or financial determination. Consult an appropriate qualified source for personal obligations.
+
+## Files
+
+- [Zakat calculator.cpp](./Zakat%20calculator.cpp) — source code
+- [Zakat Calculator.docx](./Zakat%20Calculator.docx) — project documentation
